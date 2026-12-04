@@ -1,22 +1,22 @@
 ![Yashit Arora — Software Engineering and Applied ML, Thapar Class of 2028](./profile-banner.png)
 
-I’m a Computer Science undergraduate at Thapar. I build software for forecasting, text classification, and reviewing the results of machine learning models.
+I’m a Computer Science and Engineering undergraduate at Thapar (Class of 2028), seeking software engineering and applied machine learning internships. I build full-stack applications and tools for forecasting, anomaly detection, and reviewing model outputs.
 
-[Portfolio](https://yashitarora.github.io/) · [LinkedIn](https://www.linkedin.com/in/yashit-arora/) · [LeetCode](https://leetcode.com/u/yashitarora/) · [Email](mailto:arorayashit22@gmail.com)
-
-## Engineering results
-
-| Work | Result |
-| --- | --- |
-| **NES Technology · AI/ML Internship** | Reduced short-term load forecasting error from **11.84% to 6.23% MAPE** with lag, rolling-window, and weather features. |
+**[Live portfolio](https://yashitarora.github.io/)** · [LinkedIn](https://www.linkedin.com/in/yashit-arora/) · [LeetCode](https://leetcode.com/u/yashitarora/) · [Email](mailto:arorayashit22@gmail.com)
 
 ## Selected projects
 
-- **[MeterIQ](https://github.com/aarushi2006/MeterIQ)** · Team project. Worked on the React dashboard, API integration, and investigation workflows for a smart-meter analytics platform.
-- **[MedLens](https://github.com/aarushi2006/MedLens)** · Research collaboration. The project evaluates seven independent logistic-regression models across three separate cohorts for acute kidney injury and related outcomes.
-- **CampusFind** · Built a campus lost-and-found app with photo reports, explainable match suggestions, and claim tracking using Java and Spring Boot.
-- **CompliScan** · Built an OCR workflow for packaged-product declarations, with rule-based checks and evidence views for manual review.
+| Project | What I worked on | Stack |
+| --- | --- | --- |
+| **[MeterIQ](https://github.com/aarushi2006/MeterIQ)** | Integrated the React dashboard with analytics APIs for consumption trends, load forecasts, and anomaly flags. Contributed to case assignment and documented eight functional test cases. Team project. | React, Node.js, Express, MongoDB, FastAPI |
+| **[MedLens](https://github.com/aarushi2006/MedLens)** | Collaborated on a research prototype evaluating seven logistic regression models across three separate cohorts for acute kidney injury and related outcomes. | Python, scikit-learn, Streamlit |
+| **[CampusFind](https://yashitarora.github.io/#campusfind)** | Built photo-based lost-and-found reports, weighted and explainable match suggestions, and a claims workflow from staff review through item handover. | Java, Spring Boot, PostgreSQL, Flyway |
+| **[CompliScan](https://yashitarora.github.io/#compliscan)** | Built an OCR workflow that extracts mandatory packaged-product declarations, checks them against rules, and presents evidence for manual review. | PaddleOCR, computer vision, rule-based validation |
 
-**More work** · [EmotionSense](https://github.com/yashitarora/nlp-emotion-app) reached 86.38% test accuracy and 0.8144 macro F1 on six-class text classification.
+## Internship
 
-**Tools** · Java, Spring Boot, PostgreSQL, React, Express, Python, scikit-learn, Streamlit
+**AI/ML Intern at NES Technologies.** Reduced short-term electricity load forecasting error from **11.84% to 6.23% MAPE** using Python, lag and rolling-window features, and weather data. Used time-ordered validation and built a workflow to prioritize unusual smart-meter events for review.
+
+## More work
+
+[EmotionSense](https://github.com/yashitarora/nlp-emotion-app) achieved **86.38% test accuracy** and **0.8144 macro F1** on six-class emotion classification.
