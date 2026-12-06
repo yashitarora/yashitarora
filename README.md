@@ -1,22 +1,40 @@
-![Yashit Arora — Software Engineering and Applied ML, Thapar Class of 2028](./profile-banner.png)
+# Yashit Arora
 
-I’m a Computer Science and Engineering undergraduate at Thapar (Class of 2028), seeking software engineering and applied machine learning internships. I build full-stack applications and tools for forecasting, anomaly detection, and reviewing model outputs.
+**I build forecasting models and the software around them.** I study Computer Science at Thapar Institute of Engineering and Technology, graduate in 2028, and am looking for applied machine learning and software engineering internships.
 
-**[Live portfolio](https://yashitarora.github.io/)** · [LinkedIn](https://www.linkedin.com/in/yashit-arora/) · [LeetCode](https://leetcode.com/u/yashitarora/) · [Email](mailto:arorayashit22@gmail.com)
+[![Explore my portfolio at yashitarora.github.io](./portfolio-link.svg)](https://yashitarora.github.io/)
+
+[Résumé (PDF)](https://yashitarora.github.io/Yashit_Arora_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/yashit-arora/) · [LeetCode](https://leetcode.com/u/yashitarora/) · [Email me](mailto:arorayashit22@gmail.com)
 
 ## Selected projects
 
-| Project | What I worked on | Stack |
-| --- | --- | --- |
-| **[MeterIQ](https://github.com/aarushi2006/MeterIQ)** | Integrated the React dashboard with analytics APIs for consumption trends, load forecasts, and anomaly flags. Contributed to case assignment and documented eight functional test cases. Team project. | React, Node.js, Express, MongoDB, FastAPI |
-| **[MedLens](https://github.com/aarushi2006/MedLens)** | Collaborated on a research prototype evaluating seven logistic regression models across three separate cohorts for acute kidney injury and related outcomes. | Python, scikit-learn, Streamlit |
-| **[CampusFind](https://yashitarora.github.io/#campusfind)** | Built photo-based lost-and-found reports, weighted and explainable match suggestions, and a claims workflow from staff review through item handover. Added JUnit 5 and Spring Boot integration tests for matching and claims. **On PostgreSQL 16, only one of two simultaneous staff approvals for competing claims on the same item succeeds.** [Passing PostgreSQL check](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618712041) · [93 passing tests](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618711830). [Public source](https://github.com/yashitarora/campusfind-showcase) · [Interactive demo](https://yashitarora.github.io/campusfind-demo/) | Java, Spring Boot, PostgreSQL, Flyway, JUnit 5 |
-| **[CompliScan](https://yashitarora.github.io/#compliscan)** | Built an OCR workflow that extracts mandatory packaged-product declarations, checks them against rules, and presents evidence for manual review. | PaddleOCR, computer vision, rule-based validation |
+### MeterIQ · Team project
 
-## Internship
+Our team built a platform for exploring electricity use, forecasting demand, and investigating unusual readings. I worked on two parts of it.
 
-**AI/ML Intern at NES Technologies.** Reduced short-term electricity load forecasting error from **11.84% to 6.23% MAPE** using Python, lag and rolling-window features, and weather data. Used time-ordered validation and built a workflow to prioritize unusual smart-meter events for review.
+- **Customer billing.** I built the flow that turns a customer’s meter readings into monthly statements. Customers can review usage and bill history, try a demo payment, and download a PDF bill or receipt. [Billing pull request](https://github.com/aarushi2006/MeterIQ/pull/2)
+- **Forecast evaluation.** I removed features that used the value we were trying to predict and applied a common time cutoff across meters. I also restored the anomaly evaluation module and added regression tests to CI. [Forecasting pull request](https://github.com/aarushi2006/MeterIQ/pull/8)
+
+[Open MeterIQ](https://meter-iq.vercel.app/) · [Team repository](https://github.com/aarushi2006/MeterIQ)
+
+### MedLens · Research collaboration
+
+I contributed to model training and evaluation for a study of kidney injury and related outcomes. Our team evaluated seven separate logistic regression models across three patient cohorts using Python and scikit-learn. [MedLens repository](https://github.com/aarushi2006/MedLens)
+
+### CampusFind · Independent project
+
+I built a campus lost-and-found app with explainable match suggestions and a staff claim-review workflow. I wrote a PostgreSQL 16 integration test for two staff members approving competing claims on the same item. Exactly one approval succeeds. [Website](https://yashitarora.github.io/campusfind-showcase/) · [Source](https://github.com/yashitarora/campusfind-showcase) · [93 passing tests](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618711830) · [PostgreSQL concurrency check](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618712041)
+
+### CompliScan · Independent project
+
+I built a PaddleOCR workflow that reads packaged-product labels, extracts declarations such as maximum retail price and net quantity, and shows reviewers the evidence behind each flagged field. [CompliScan on my portfolio](https://yashitarora.github.io/#compliscan)
+
+## Experience
+
+**AI/ML Intern · NES Technologies**
+
+I used weather data and past electricity demand to forecast short-term load. On time-ordered validation, I reduced mean absolute percentage error from **11.84% to 6.23%**. I also built a workflow for prioritizing unusual meter events for review.
 
 ## More work
 
-[EmotionSense](https://github.com/yashitarora/nlp-emotion-app) achieved **86.38% test accuracy** and **0.8144 macro F1** on six-class emotion classification.
+My six-class emotion classifier achieved **0.8144 macro F1** and **86.38% accuracy** on its test split. [EmotionSense repository](https://github.com/yashitarora/nlp-emotion-app)
