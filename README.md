@@ -27,7 +27,11 @@ I built a campus lost-and-found app with explainable match suggestions and a sta
 
 ### CompliScan · Smart India Hackathon (SIH) team project
 
-Our team built CompliScan to help inspectors check product labels. We used PaddleOCR to extract the maximum retail price and net quantity, then highlighted the label text behind each flagged field so reviewers could check it against the original image. [Team repository](https://github.com/sawaransh/CompliScan) · [Portfolio](https://yashitarora.github.io/#compliscan)
+Our team built CompliScan to help inspectors check prices and quantities on product labels using PaddleOCR.
+
+I found that a missing price on the front of a package could be filled with the “70” from “70 g” on the back. In [my fix (PR #1)](https://github.com/sawaransh/CompliScan/pull/1), I changed the evaluator to read each photo separately and keep each field tied to its source image. **All 8 regression tests I wrote passed locally**, including checks for split labels and conflicting prices.
+
+[Team repository](https://github.com/sawaransh/CompliScan) · [Portfolio](https://yashitarora.github.io/#compliscan)
 
 ## Experience
 
