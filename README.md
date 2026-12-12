@@ -25,9 +25,9 @@ I contributed to model training and evaluation for a study of kidney injury and 
 
 I built a campus lost-and-found app with explainable match suggestions and a staff claim-review workflow. I wrote a PostgreSQL 16 integration test for two staff members approving competing claims on the same item. Exactly one approval succeeds. [Website](https://yashitarora.github.io/campusfind-showcase/) · [Source](https://github.com/yashitarora/campusfind-showcase) · [93 passing tests](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618711830) · [PostgreSQL concurrency check](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618712041)
 
-### CompliScan · Independent project
+### CompliScan · Smart India Hackathon (SIH) team project
 
-I built a PaddleOCR workflow that reads packaged-product labels, extracts declarations such as maximum retail price and net quantity, and shows reviewers the evidence behind each flagged field. [CompliScan on my portfolio](https://yashitarora.github.io/#compliscan)
+Our team built CompliScan to help inspectors check product labels. We used PaddleOCR to extract the maximum retail price and net quantity, then highlighted the label text behind each flagged field so reviewers could check it against the original image. [Team repository](https://github.com/sawaransh/CompliScan) · [Portfolio](https://yashitarora.github.io/#compliscan)
 
 ## Experience
 
