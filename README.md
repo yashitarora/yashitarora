@@ -1,6 +1,6 @@
 # Yashit Arora
 
-**I build forecasting models and the software around them.** I study Computer Science at Thapar Institute of Engineering and Technology, graduate in 2028, and am looking for applied machine learning and software engineering internships.
+**I work on time-series forecasting and anomaly detection.** I’m an AI/ML major at Thapar Institute of Engineering and Technology, graduating in 2028. I’m looking for internships in applied machine learning and data science.
 
 [![Explore my portfolio at yashitarora.github.io](./portfolio-link.svg)](https://yashitarora.github.io/)
 
@@ -12,14 +12,14 @@
 
 Our team built a platform for exploring electricity use, forecasting demand, and investigating unusual readings. I worked on two parts of it.
 
-- **Customer billing.** I built the flow that turns a customer’s meter readings into monthly statements. Customers can review usage and bill history, try a demo payment, and download a PDF bill or receipt. [Billing pull request](https://github.com/aarushi2006/MeterIQ/pull/2)
 - **Forecast evaluation.** I removed features that used the value we were trying to predict and applied a common time cutoff across meters. I also restored the anomaly evaluation module and added regression tests to CI. [Forecasting pull request](https://github.com/aarushi2006/MeterIQ/pull/8)
+- **Customer billing.** I built the flow that turns a customer’s meter readings into monthly statements. Customers can review usage and bill history, try a demo payment, and download a PDF bill or receipt. [Billing pull request](https://github.com/aarushi2006/MeterIQ/pull/2)
 
 [Open MeterIQ](https://meter-iq.vercel.app/) · [Team repository](https://github.com/aarushi2006/MeterIQ)
 
 ### MedLens · Research collaboration
 
-I contributed to model training and evaluation for a study of kidney injury and related outcomes. Our team evaluated seven separate logistic regression models across three patient cohorts using Python and scikit-learn. [MedLens repository](https://github.com/aarushi2006/MedLens)
+Our team evaluated seven logistic regression models across three patient cohorts. I contributed to model training and evaluation and [wrote a script to reproduce the 14-day kidney injury progression results](https://github.com/aarushi2006/MedLens/pull/1). The rerun matched all 601 saved test predictions. [MedLens repository](https://github.com/aarushi2006/MedLens)
 
 ### CampusFind · Independent project
 
