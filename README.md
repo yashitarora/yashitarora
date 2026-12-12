@@ -1,43 +1,50 @@
 # Yashit Arora
 
-**I work on time-series forecasting and anomaly detection.** I’m an AI/ML major at Thapar Institute of Engineering and Technology, graduating in 2028. I’m looking for internships in applied machine learning and data science.
+**Software Developer | AI/ML & Data Science**
+
+I’m a Computer Science student at Thapar Institute of Engineering & Technology, graduating in 2028. I build web applications and test how well machine learning models work on new data. I’m looking for Summer 2027 internships.
 
 [![Explore my portfolio at yashitarora.github.io](./portfolio-link.svg)](https://yashitarora.github.io/)
 
 [Résumé (PDF)](https://yashitarora.github.io/Yashit_Arora_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/yashit-arora/) · [LeetCode](https://leetcode.com/u/yashitarora/) · [Email me](mailto:arorayashit22@gmail.com)
 
-## Selected projects
+## Featured project
 
-### MeterIQ · Team project
+### [MeterIQ](https://github.com/aarushi2006/MeterIQ) · Team project
 
-Our team built a platform for exploring electricity use, forecasting demand, and investigating unusual readings. I worked on two parts of it.
+Our team built a platform that helps customers understand their electricity bills and lets operators review demand forecasts and unusual usage across **84 meters**.
 
-- **Forecast evaluation.** I removed features that used the value we were trying to predict and applied a common time cutoff across meters. I also restored the anomaly evaluation module and added regression tests to CI. [Forecasting pull request](https://github.com/aarushi2006/MeterIQ/pull/8)
-- **Customer billing.** I built the flow that turns a customer’s meter readings into monthly statements. Customers can review usage and bill history, try a demo payment, and download a PDF bill or receipt. [Billing pull request](https://github.com/aarushi2006/MeterIQ/pull/2)
+- **[Model evaluation](https://github.com/aarushi2006/MeterIQ/pull/8)** — I removed features that leaked the prediction target, applied the same train/test cutoff across meters and restored the anomaly evaluation module. I added regression tests to GitHub Actions.
+- **[Customer billing](https://github.com/aarushi2006/MeterIQ/pull/2)** — I built the APIs for monthly statements, usage history and PDF receipts. I checked one monthly bill against **13,920 historical readings**.
 
-[Open MeterIQ](https://meter-iq.vercel.app/) · [Team repository](https://github.com/aarushi2006/MeterIQ)
+[Open the app](https://meter-iq.vercel.app/)
 
-### MedLens · Research collaboration
+## Other projects
 
-Our team evaluated seven logistic regression models across three patient cohorts. I contributed to model training and evaluation and [wrote a script to reproduce the 14-day kidney injury progression results](https://github.com/aarushi2006/MedLens/pull/1). The rerun matched all 601 saved test predictions. [MedLens repository](https://github.com/aarushi2006/MedLens)
+### [MedLens](https://github.com/aarushi2006/MedLens) · Research collaboration
 
-### CampusFind · Independent project
+I helped train and evaluate seven logistic regression models across three patient cohorts. [My evaluation script](https://github.com/aarushi2006/MedLens/pull/1) reproduced all **601 saved predictions** for the 14-day kidney injury progression model and checked the original evaluation metrics.
 
-I built a campus lost-and-found app with explainable match suggestions and a staff claim-review workflow. I wrote a PostgreSQL 16 integration test for two staff members approving competing claims on the same item. Exactly one approval succeeds. [Website](https://yashitarora.github.io/campusfind-showcase/) · [Source](https://github.com/yashitarora/campusfind-showcase) · [93 passing tests](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618711830) · [PostgreSQL concurrency check](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618712041)
+### [CampusFind](https://github.com/yashitarora/campusfind-showcase) · Independent project
 
-### CompliScan · Smart India Hackathon (SIH) team project
+I built a campus lost-and-found app that explains why two reports might match. My PostgreSQL integration test verifies that when two staff members approve competing claims for the same item simultaneously, only one approval succeeds.
 
-Our team built CompliScan to help inspectors check prices and quantities on product labels using PaddleOCR.
+[Website](https://yashitarora.github.io/campusfind-showcase/) · [93 passing tests](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618711830) · [PostgreSQL concurrency check](https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618712041)
 
-I found that a missing price on the front of a package could be filled with the “70” from “70 g” on the back. In [my fix (PR #1)](https://github.com/sawaransh/CompliScan/pull/1), I changed the evaluator to read each photo separately and keep each field tied to its source image. **All 8 regression tests I wrote passed locally**, including checks for split labels and conflicting prices.
+### [CompliScan](https://github.com/sawaransh/CompliScan) · Smart India Hackathon (SIH) team project
 
-[Team repository](https://github.com/sawaransh/CompliScan) · [Portfolio](https://yashitarora.github.io/#compliscan)
+Our team used PaddleOCR to check product labels. [I fixed a bug](https://github.com/sawaransh/CompliScan/pull/1) that could turn “70 g” on the back of a package into a price of ₹70 on the front. Each extracted value now stays tied to its source photo. **All 8 regression tests passed locally.** [Project overview](https://yashitarora.github.io/#compliscan)
 
 ## Experience
 
-**AI/ML Intern · NES Technologies**
+**AI/ML Intern · NES Technologies · Summer 2026**
 
-I used weather data and past electricity demand to forecast short-term load. On time-ordered validation, I reduced mean absolute percentage error from **11.84% to 6.23%**. I also built a workflow for prioritizing unusual meter events for review.
+I used weather data and past electricity demand to reduce short-term forecasting error from **11.84% to 6.23% MAPE** on time-ordered validation. I also built a workflow to prioritize unusual meter events for review.
+
+## Tools I use
+
+- **Machine learning and data** — Python, SQL, pandas, NumPy, scikit-learn, PaddleOCR
+- **Software development** — FastAPI, Java, Spring Boot, React, PostgreSQL, GitHub Actions
 
 ## More work
 
